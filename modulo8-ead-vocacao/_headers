@@ -1,0 +1,7 @@
+# Cabeçalhos de segurança para Cloudflare Pages (Direct Upload ou Git)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  # Em produção, descomente e informe o domínio oficial do EAD da Vocação:
+  # Content-Security-Policy: frame-ancestors 'self' https://SEU-DOMINIO-EAD.com.br

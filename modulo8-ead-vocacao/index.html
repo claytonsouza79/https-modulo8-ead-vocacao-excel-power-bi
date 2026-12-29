@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vocação EAD — Módulo 8 (Aulas 44 e 47 EAD): Visualização, Dashboards e Compartilhamento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="public/css/tokens.css" />
+  <link rel="stylesheet" href="public/css/base.css" />
+  <link rel="stylesheet" href="public/css/components.css" />
+</head>
+<body>
+  <header class="app-header" id="app-header"></header>
+  <nav class="module-nav" id="app-nav" aria-label="Navegação do Módulo 8 EAD"></nav>
+
+  <div class="app-shell">
+    <main id="app-main"></main>
+  </div>
+
+  <footer class="app-footer">
+    <img src="public/assets/img/logo-vocacao.png" alt="Vocação" class="footer-logo-img" />
+    <strong>VOCAÇÃO</strong> • Onde potencial encontra caminho • Plataforma EAD — Excel com Power BI (Módulo 8 • Somente Aulas EAD 44 e 47)<br/>
+    Referência técnica exclusiva: <strong>Documentação Oficial da Microsoft</strong> (Power BI Desktop — Versão Gratuita (Visualização & Compartilhamento)).
+  </footer>
+
+  <div class="toast" id="app-toast" role="status" aria-live="polite"></div>
+
+  <!-- Camada MODEL -->
+  <script src="app/models/ModuleModel.js"></script>
+  <script src="app/models/GameModel.js"></script>
+  <script src="app/models/ProgressModel.js"></script>
+
+  <!-- Camada VIEW -->
+  <script src="app/views/LayoutView.js"></script>
+  <script src="app/views/OverviewView.js"></script>
+  <script src="app/views/LessonView.js"></script>
+  <script src="app/views/GameZoneView.js"></script>
+
+  <!-- Camada CONTROLLER -->
+  <script src="app/controllers/LessonController.js"></script>
+  <script src="app/controllers/GameController.js"></script>
+  <script src="app/controllers/AppController.js"></script>
+</body>
+</html>

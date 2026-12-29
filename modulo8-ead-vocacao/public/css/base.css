@@ -1,0 +1,22 @@
+/* public/css/base.css */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background: var(--voc-fundo);
+  color: var(--voc-texto);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; }
+code {
+  font-family: var(--font-code);
+  background: #e8f4f8;
+  color: var(--voc-azul-profundo);
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 0.9em;
+  font-weight: 700;
+}
+h1, h2, h3, h4 { line-height: 1.25; }

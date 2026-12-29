@@ -1,0 +1,22 @@
+/* public/css/tokens.css — Identidade Visual Oficial ONG Vocação */
+:root {
+  --voc-azul-profundo: #004a6d;
+  --voc-azul-petroleo: #002a3a;
+  --voc-turquesa: #00e3e6;
+  --voc-amarelo: #edcd01;
+  --voc-rosa: #fd3168;
+  --voc-verde: #00e04b;
+  --voc-laranja: #e03f2a;
+  --voc-azul-claro: #d9fbff;
+  --voc-fundo: #f2f7fa;
+  --voc-branco: #ffffff;
+  --voc-texto: #102a3a;
+  --voc-texto-suave: #4a6575;
+  --voc-borda: #d4e4ed;
+  --shadow-sm: 0 4px 12px rgba(0, 42, 58, 0.08);
+  --shadow-md: 0 10px 28px rgba(0, 42, 58, 0.14);
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --font-main: 'Raleway', system-ui, -apple-system, sans-serif;
+  --font-code: 'Consolas', 'Courier New', monospace;
+}
